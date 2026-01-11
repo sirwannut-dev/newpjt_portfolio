@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mahboob Aalam | SAP SD Consultant</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="portfolio1.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="container nav-wrap">
+      <div class="brand">Mahboob<span>Alam</span></div>
+      <div class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div>
+        <span class="badge">SAP SD / Implementation / Support / Rollout</span>
+        <h1>Enterprise <span>Resource</span><br/>Planning</h1>
+        <p class="lead">
+          I'm <b>Mahboob Alam</b>, an SAP SD Consultant with a proven track record in full lifecycle implementations, S/4HANA transformations, and process optimization. Results-oriented, and a strong communicator.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn ghost" href="#contact">Hire Me</a>
+        </div>
+
+        <div class="stats">
+          <div class="stat"><b id="stat1">0</b><div class="muted">Implementations</div></div>
+          <div class="stat"><b id="stat2">0</b><div class="muted">Technologies</div></div>
+          <div class="stat"><b id="stat3">0</b><div class="muted">Certifications</div></div>
+        </div>
+      </div>
+
+      <div class="avatar" style="border-radius:50%; overflow:hidden; max-width:320px; margin:auto;">
+        <img src="aalamSirWhatsApp Image 2026-01-07 at 10.48.13 PM.jpeg"
+             alt="Mahboob Alam"
+             style="width:100%;height:100%;object-fit:cover;border-radius:50%" />
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2 class="section-title">About Me</h2>
+      <p class="muted">
+        Hello, I am Mahboob Alam, an experienced SAP SD (Sales and Distribution) consultant with a proven track record in full lifecycle implementations, S/4HANA transformations, and process optimization.
+      </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h2 class="section-title">Core Skills</h2>
+      <div class="grid grid-3">
+        <div class="card">
+          <b>Integration</b>
+          <div class="tags">
+            <span class="pill">SAP CPI</span><span class="pill">Integration Suite</span><span class="pill">REST</span><span class="pill">SOAP</span><span class="pill">SFTP</span><span class="pill">EDI</span>
+          </div>
+        </div>
+        <div class="card">
+          <b>Development</b>
+          <div class="tags">
+            <span class="pill">Groovy</span><span class="pill">XSLT</span><span class="pill">JavaScript</span><span class="pill">XML</span><span class="pill">JSON</span>
+          </div>
+        </div>
+        <div class="card">
+          <b>Platforms</b>
+          <div class="tags">
+            <span class="pill">SAP BTP</span><span class="pill">S/4HANA</span><span class="pill">SuccessFactors</span><span class="pill">CPI APIs</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+      <h2 class="section-title">Experience</h2>
+      <div class="timeline">
+        <div class="tl-item card">
+          <b>SAP SD Consultant – Docsys Kalmin Solution</b>
+          <div class="muted">2024</div>
+          <p class="muted">
+            SAP SD consultant with experience in full lifecycle implementations and S/4HANA transformations.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2 class="section-title">Projects</h2>
+      <div class="grid grid-3">
+        <div class="card project">
+          <b>Employee Data Integration</b>
+          <p class="muted">SuccessFactors → S/4 via CPI using Groovy filters and XSLT mapping.</p>
+          <div class="actions">
+            <button class="btn" onclick="openModal('Employee Integration','End-to-end employee master data integration using SAP CPI with validation, mapping, and monitoring.')">Details</button>
+          </div>
+        </div>
+        <div class="card project">
+          <b>EDI Invoice Automation</b>
+          <p class="muted">X12 Invoice mapped to SAP IDoc with business validations.</p>
+          <div class="actions">
+            <button class="btn" onclick="openModal('EDI Automation','Automated invoice processing with EDI X12 to SAP IDoc using CPI with error handling and reprocessing.')">Details</button>
+          </div>
+        </div>
+        <div class="card project">
+          <b>SFTP File Processing</b>
+          <p class="muted">Inbound/Outbound file handling with encryption and scheduling.</p>
+          <div class="actions">
+            <button class="btn" onclick="openModal('SFTP Integration','Automated file transfers using CPI SFTP adapters with monitoring and alerts.')">Details</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2 class="section-title">Contact</h2>
+      <div class="grid grid-2">
+        <div class="card">
+          <b>Get in touch</b>
+          <p class="muted">Email: imaalam014@gmail.com</p>
+          <p class="muted">Phone: +91 8368753435</p>
+        </div>
+        <div class="card">
+          <form onsubmit="sendMessage(event)">
+            <input required placeholder="Your Name" />
+            <input required type="email" placeholder="Your Email" />
+            <textarea required rows="4" placeholder="Your Message"></textarea>
+            <button class="btn primary" type="submit">Send</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">© <span id="year"></span> Mahboob Alam • SAP SD Consultant</footer>
+
+  <!-- MODAL -->
+  <div id="modal">
+    <div class="card modal-box">
+      <b id="modalTitle"></b>
+      <p class="muted" id="modalBody"></p>
+      <button class="btn" onclick="closeModal()">Close</button>
+    </div>
+  </div>
+
+  <!-- External JS -->
+  <script src="portfolio1.js"></script>
+</body>
+</html>
